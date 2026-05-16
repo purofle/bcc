@@ -289,6 +289,9 @@ int handle_event(void *ctx, void *data, size_t data_sz)
 
 	blaze_syms_free(syms);
 #endif
+
+	/* sps_cnt is unused when USE_BLAZESYM is not defined */
+	(void)sps_cnt;
 	return 0;
 }
 
